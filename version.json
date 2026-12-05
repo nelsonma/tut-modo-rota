@@ -1,8 +1,8 @@
 {
- "versionCode": 21,
- "versionName": "2.12",
+ "versionCode": 22,
+ "versionName": "2.13",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Entre voltas, o autocarro fica à vista no mapa, parado no Terminal, com a hora a que volta a sair (toque para ver). Tempo real: previsões enganadoras deixam de aparecer.",
+ "notes": "A hora de sair passa a ter 3 min de folga: o autocarro pode passar adiantado. As opções mostram a folga e, quando já está à justa, dizem \"Sair já!\".",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json"
 }
