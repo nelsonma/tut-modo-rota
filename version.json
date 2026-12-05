@@ -1,8 +1,8 @@
 {
- "versionCode": 18,
- "versionName": "2.10",
+ "versionCode": 19,
+ "versionName": "2.10.1",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Tempo real (experimental): quando o autocarro da missão está a caminho, a app mostra a hora prevista em direto e o atraso, e ajusta o resto dessa volta. Os autocarros no mapa andam com esse atraso.",
+ "notes": "Corrige a 2.10, que não abria. Tempo real (experimental): quando o autocarro da missão está a caminho, a app mostra a hora prevista em direto e o atraso, e ajusta o resto dessa volta.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json"
 }
