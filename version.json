@@ -1,8 +1,10 @@
 {
- "versionCode": 22,
- "versionName": "2.13",
+ "versionCode": 23,
+ "versionName": "2.14",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "A hora de sair passa a ter 3 min de folga: o autocarro pode passar adiantado. As opções mostram a folga e, quando já está à justa, dizem \"Sair já!\".",
+ "notes": "Novas linhas regionais das escolas (703 a 734): horários, paragens e percursos. No mapa, o botão alterna entre Só TUT, Ver tudo e Só regionais. As viagens só em período escolar aparecem apenas nos dias de aulas. A posição das paragens nas localidades é aproximada: quando estiver numa, abra-a e toque em \"Estou nesta paragem\".",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
- "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json"
+ "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
+ "data2Version": "2026-12-10 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, localidades aproximadas)",
+ "data2Url": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data_v2.json"
 }
