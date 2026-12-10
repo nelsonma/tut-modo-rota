@@ -1,8 +1,8 @@
 {
- "versionCode": 24,
- "versionName": "2.15",
+ "versionCode": 25,
+ "versionName": "2.16",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Viagens: mais opções até ao fim do dia (ida e volta), botões Hoje/Amanhã sempre visíveis e opções para amanhã quando já não há autocarros hoje.",
+ "notes": "Mapa: lupa para procurar o destino (paragem, aldeia ou sítio guardado), com resultados à medida que escreve.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-10 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, localidades aproximadas)",
