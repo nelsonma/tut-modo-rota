@@ -1,10 +1,10 @@
 {
- "versionCode": 27,
- "versionName": "2.18",
+ "versionCode": 28,
+ "versionName": "2.19",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Ida e volta logo debaixo de 'Chegar às'. A viagem marcada fica no mapa até ser feita ou cancelada (já não desaparece ao fechar ou mudar de ecrã).",
+ "notes": "Linhas regionais desenhadas pela estrada (já não em linha reta) e com cores diferentes das TUT.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
- "data2Version": "2026-12-10 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, localidades aproximadas)",
+ "data2Version": "2026-12-10b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, localidades aproximadas, traçados pela estrada)",
  "data2Url": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data_v2.json"
 }
