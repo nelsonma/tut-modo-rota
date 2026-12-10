@@ -1,8 +1,8 @@
 {
- "versionCode": 25,
- "versionName": "2.16",
+ "versionCode": 26,
+ "versionName": "2.17",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Mapa: lupa para procurar o destino (paragem, aldeia ou sítio guardado), com resultados à medida que escreve.",
+ "notes": "Ida e volta: escolha o horário da ida e o da volta antes de confirmar; no fim da ida, 'Começar a volta' inicia a missão de regresso.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-10 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, localidades aproximadas)",
