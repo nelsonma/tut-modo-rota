@@ -1,7 +1,7 @@
 {
  "versionCode": 30,
  "versionName": "2.21",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=30",
  "notes": "Nova missão: marque a paragem onde está e ganhe XP quando os colegas confirmarem. Pode dizer se a paragem tem abrigo.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
