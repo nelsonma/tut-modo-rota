@@ -5,6 +5,6 @@
  "notes": "Linhas regionais desenhadas pela estrada (já não em linha reta) e com cores diferentes das TUT.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
- "data2Version": "2026-12-14 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
+ "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
  "data2Url": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data_v2.json"
 }

@@ -1,8 +1,8 @@
 {
- "version": "2026-12-14 (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
+ "version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
  "source": "Horários oficiais TUT (PDF Barraqueiro Oeste, https://barraqueiro-oeste.pt/horarios-em-pdf/). Paragens, ordem e traçado dos percursos: OpenStreetMap (© contribuidores OpenStreetMap, ODbL), relações 21018000, 21018001, 11484122, 18611889, 18612047, 18612006. Horas das paragens sem hora no PDF calculadas pela distância ao longo do percurso. Linhas regionais das escolas: horários dos PDFs da Barraqueiro Oeste (horas das paragens entre localidades calculadas pela distância); paragens e ordem da lista oficial do motor de pesquisa de horários da Barraqueiro Oeste (dez. 2026); localidades que não constam dela no centro da localidade; traçado pela rede de estradas do OpenStreetMap.",
  "isSample": false,
- "revision": 5,
+ "revision": 6,
  "stops": [
   {
    "id": "APECI",
@@ -690,7 +690,7 @@
   },
   {
    "id": "RP_30614",
-   "name": "Aldeia N. Senhora Glória cruzt. EN9",
+   "name": "Aldeia de N.ª Sr.ª da Glória cruzt. EN9",
    "lat": 39.080308,
    "lon": -9.184448
   },
@@ -714,13 +714,13 @@
   },
   {
    "id": "RP_30751",
-   "name": "Serra S. Julião, Matadouro",
+   "name": "Serra de São Julião, Matadouro",
    "lat": 39.089513,
    "lon": -9.166925
   },
   {
    "id": "RP_30752",
-   "name": "Serra São Julião",
+   "name": "Serra de São Julião",
    "lat": 39.092467,
    "lon": -9.167278
   },
@@ -732,13 +732,13 @@
   },
   {
    "id": "RP_30829",
-   "name": "Aldeia N. Senhora da Glória, centro",
+   "name": "Aldeia de N.ª Sr.ª da Glória, centro",
    "lat": 39.085913,
    "lon": -9.180608
   },
   {
    "id": "RP_30830",
-   "name": "Aldeia N. Senhora da Glória, Casa do Vale",
+   "name": "Aldeia de N.ª Sr.ª da Glória, Casa do Vale",
    "lat": 39.084928,
    "lon": -9.181717
   },
@@ -894,19 +894,19 @@
   },
   {
    "id": "RP_41135",
-   "name": "Póvoa Penafirme, R. João Paulo II, Junto N.º 12",
+   "name": "Póvoa de Penafirme, R. João Paulo II, Junto N.º 12",
    "lat": 39.14579,
    "lon": -9.354988
   },
   {
    "id": "RP_41136",
-   "name": "Póvoa Penafirme, R. João Paulo II, Junto N.º 28",
+   "name": "Póvoa de Penafirme, R. João Paulo II, Junto N.º 28",
    "lat": 39.1444,
    "lon": -9.359208
   },
   {
    "id": "RP_41137",
-   "name": "Póvoa Penafirme, R. João Paulo II, Junto N.º 2",
+   "name": "Póvoa de Penafirme, R. João Paulo II, Junto N.º 2",
    "lat": 39.144183,
    "lon": -9.363108
   },
@@ -1002,7 +1002,7 @@
   },
   {
    "id": "RP_41171",
-   "name": "Póvoa Penafirme, Frente Externato Penafirme",
+   "name": "Póvoa de Penafirme, Frente Externato Penafirme",
    "lat": 39.141568,
    "lon": -9.352675
   },
@@ -1146,7 +1146,7 @@
   },
   {
    "id": "RP_41214",
-   "name": "Póvoa Penafirme, X R. Externato",
+   "name": "Póvoa de Penafirme, X R. Externato",
    "lat": 39.144802,
    "lon": -9.354457
   },
@@ -1194,19 +1194,19 @@
   },
   {
    "id": "RP_41230",
-   "name": "Ribeira Pedrulhos, R. São Miguel, Junto N.º 67 A",
+   "name": "Ribeira de Pedrulhos, R. São Miguel, Junto N.º 67 A",
    "lat": 39.083622,
    "lon": -9.303475
   },
   {
    "id": "RP_41231",
-   "name": "Ribeira Pedrulhos, R. São Miguel, Junto N.º 37",
+   "name": "Ribeira de Pedrulhos, R. São Miguel, Junto N.º 37",
    "lat": 39.083015,
    "lon": -9.298737
   },
   {
    "id": "RP_41232",
-   "name": "Ribeira Pedrulhos, R. São Miguel, Junto N.º 14",
+   "name": "Ribeira de Pedrulhos, R. São Miguel, Junto N.º 14",
    "lat": 39.080258,
    "lon": -9.296303
   },
@@ -1386,37 +1386,37 @@
   },
   {
    "id": "RP_41398",
-   "name": "Outeiro Cabeça, EN 8, Frente n.º28",
+   "name": "Outeiro da Cabeça, EN 8, Frente n.º28",
    "lat": 39.189288,
    "lon": -9.182743
   },
   {
    "id": "RP_41399",
-   "name": "Outeiro Cabeça, EN 8, Junto N.º 28",
+   "name": "Outeiro da Cabeça, EN 8, Junto N.º 28",
    "lat": 39.188713,
    "lon": -9.182658
   },
   {
    "id": "RP_41400",
-   "name": "Outeiro Cabeça, EN 8, Frente N.º 14",
+   "name": "Outeiro da Cabeça, EN 8, Frente N.º 14",
    "lat": 39.192687,
    "lon": -9.181748
   },
   {
    "id": "RP_41401",
-   "name": "Outeiro Cabeça, Frente N.º 37",
+   "name": "Outeiro da Cabeça, Frente N.º 37",
    "lat": 39.191388,
    "lon": -9.182285
   },
   {
    "id": "RP_41402",
-   "name": "Outeiro Cabeça, Lrg. 1º Maio, Junto N.º 3",
+   "name": "Outeiro da Cabeça, Lrg. 1º Maio, Junto N.º 3",
    "lat": 39.190993,
    "lon": -9.178528
   },
   {
    "id": "RP_41403",
-   "name": "Outeiro Cabeça, R. Parque, Frente N.º 2",
+   "name": "Outeiro da Cabeça, R. Parque, Frente N.º 2",
    "lat": 39.193563,
    "lon": -9.177313
   },
@@ -1770,7 +1770,7 @@
   },
   {
    "id": "RP_41471",
-   "name": "Chão Sapo, Prç. Liberdade, Junto N.º 3",
+   "name": "Chão do Sapo, Prç. Liberdade, Junto N.º 3",
    "lat": 39.223377,
    "lon": -9.075997
   },
@@ -1878,7 +1878,7 @@
   },
   {
    "id": "RP_41494",
-   "name": "Chão Sapo, EN 115, Frente N.º 2, Casal Santa Susana",
+   "name": "Chão do Sapo, EN 115, Frente N.º 2, Casal Santa Susana",
    "lat": 39.224397,
    "lon": -9.082053
   },
@@ -2088,7 +2088,7 @@
   },
   {
    "id": "RP_41562",
-   "name": "Costa d'Água, R. Esperança, Junto N.º 7",
+   "name": "Costa de Água, R. Esperança, Junto N.º 7",
    "lat": 39.049947,
    "lon": -9.341613
   },
@@ -2124,7 +2124,7 @@
   },
   {
    "id": "RP_41568",
-   "name": "S. Mamede Ventosa, Av. Padre Manuel Cruz",
+   "name": "São Mamede Ventosa, Av. Padre Manuel Cruz",
    "lat": 39.065762,
    "lon": -9.308325
   },
@@ -2160,13 +2160,13 @@
   },
   {
    "id": "RP_41575",
-   "name": "Montegrão X, EM 554 X EM 555",
+   "name": "Montengrão X, EM 554 X EM 555",
    "lat": 39.054595,
    "lon": -9.295323
   },
   {
    "id": "RP_41576",
-   "name": "Montegrão, R. Lomba, Junto N.º 2",
+   "name": "Montengrão, R. Lomba, Junto N.º 2",
    "lat": 39.059335,
    "lon": -9.293867
   },
@@ -2286,13 +2286,13 @@
   },
   {
    "id": "RP_41596",
-   "name": "Serra Vila, R. Miguel Jerónimo, Junto N.º 19",
+   "name": "Serra da Vila, R. Miguel Jerónimo, Junto N.º 19",
    "lat": 39.064085,
    "lon": -9.271668
   },
   {
    "id": "RP_41598",
-   "name": "Serra Vila, EM 553 X EM 1069, Casal Repelão",
+   "name": "Serra da Vila, EM 553 X EM 1069, Casal Repelão",
    "lat": 39.074105,
    "lon": -9.266028
   },
@@ -2466,13 +2466,13 @@
   },
   {
    "id": "RP_41642",
-   "name": "Enxara Cavaleiros, EN 9-2, Junto Enxar Cavaleiros",
+   "name": "Enxara dos Cavaleiros, EN 9-2, Junto Enxar Cavaleiros",
    "lat": 38.988472,
    "lon": -9.211058
   },
   {
    "id": "RP_41643",
-   "name": "Enxara Cavaleiros, EN 9-2, Junto N.º 22 X Azenha",
+   "name": "Enxara dos Cavaleiros, EN 9-2, Junto N.º 22 X Azenha",
    "lat": 38.985353,
    "lon": -9.215922
   },
@@ -2484,13 +2484,13 @@
   },
   {
    "id": "RP_41645",
-   "name": "Enxara Bispo, EN 9-2, Frente N.º 6",
+   "name": "Enxara do Bispo, EN 9-2, Frente N.º 6",
    "lat": 38.992578,
    "lon": -9.241356
   },
   {
    "id": "RP_41646",
-   "name": "Enxara Bispo, EN 9-2, Junto N.º 6",
+   "name": "Enxara do Bispo, EN 9-2, Junto N.º 6",
    "lat": 38.992742,
    "lon": -9.241258
   },
@@ -2568,19 +2568,19 @@
   },
   {
    "id": "RP_41669",
-   "name": "Casal Barbas, Lrg. Stª. Marta, Frente Igreja",
+   "name": "Casal de Barbas, Lrg. Stª. Marta, Frente Igreja",
    "lat": 39.019672,
    "lon": -9.23858
   },
   {
    "id": "RP_41670",
-   "name": "Casal Barbas, R. Eiras, Junto N.º 4",
+   "name": "Casal de Barbas, R. Eiras, Junto N.º 4",
    "lat": 39.021302,
    "lon": -9.23892
   },
   {
    "id": "RP_41671",
-   "name": "Casal Barbas, R. Eiras, Frente N.º 11",
+   "name": "Casal de Barbas, R. Eiras, Frente N.º 11",
    "lat": 39.021352,
    "lon": -9.24532
   },
@@ -2646,7 +2646,7 @@
   },
   {
    "id": "RP_41682",
-   "name": "Casal Barbas, R. Rio Povo, Junto Escola Primária",
+   "name": "Casal de Barbas, R. Rio Povo, Junto Escola Primária",
    "lat": 39.02113,
    "lon": -9.238547
   },
@@ -2664,13 +2664,13 @@
   },
   {
    "id": "RP_41685",
-   "name": "Portela Bispo, R. Estr. Principal, Bela Vista",
+   "name": "Portela do Bispo, R. Estr. Principal, Bela Vista",
    "lat": 39.030093,
    "lon": -9.20701
   },
   {
    "id": "RP_41686",
-   "name": "Portela Bispo, R. Estr. Principal, Junto N.º 18",
+   "name": "Portela do Bispo, R. Estr. Principal, Junto N.º 18",
    "lat": 39.029975,
    "lon": -9.203912
   },
@@ -2712,7 +2712,7 @@
   },
   {
    "id": "RP_41697",
-   "name": "Portela Bispo, R. Estr. Principal, Qtª. Mimosas",
+   "name": "Portela do Bispo, R. Estr. Principal, Qtª. Mimosas",
    "lat": 39.03193,
    "lon": -9.200677
   },
@@ -2826,25 +2826,25 @@
   },
   {
    "id": "RP_41717",
-   "name": "Póvoa Galega, Estrada Charneca X Av. Portugal",
+   "name": "Póvoa da Galega, Estrada Charneca X Av. Portugal",
    "lat": 38.928963,
    "lon": -9.202545
   },
   {
    "id": "RP_41718",
-   "name": "Póvoa Galega, Av. Portugal, Junto N.º 44",
+   "name": "Póvoa da Galega, Av. Portugal, Junto N.º 44",
    "lat": 38.931108,
    "lon": -9.202563
   },
   {
    "id": "RP_41719",
-   "name": "Póvoa Galega, Av. Portugal, Frente N.º 49",
+   "name": "Póvoa da Galega, Av. Portugal, Frente N.º 49",
    "lat": 38.934242,
    "lon": -9.202092
   },
   {
    "id": "RP_41720",
-   "name": "Póvoa Galega, Av.10 Junho N.º 21, Casais Pedregulho",
+   "name": "Póvoa da Galega, Av.10 Junho N.º 21, Casais Pedregulho",
    "lat": 38.941493,
    "lon": -9.199967
   },
@@ -2922,25 +2922,25 @@
   },
   {
    "id": "RP_41734",
-   "name": "Venda Pinheiro-Av. 9 de Julho, Junto Nº5C",
+   "name": "Venda do Pinheiro, Av. 9 de Julho, Junto Nº5C",
    "lat": 38.917485,
    "lon": -9.229335
   },
   {
    "id": "RP_41736",
-   "name": "Venda Pinheiro-Av. 9 de Julho, Junto Nº41",
+   "name": "Venda do Pinheiro, Av. 9 de Julho, Junto Nº41",
    "lat": 38.920277,
    "lon": -9.23029
   },
   {
    "id": "RP_41737",
-   "name": "Venda Pinheiro-Av. 9 de Julho, Junto Nº86",
+   "name": "Venda do Pinheiro, Av. 9 de Julho, Junto Nº86",
    "lat": 38.925587,
    "lon": -9.233107
   },
   {
    "id": "RP_41740",
-   "name": "Venda Pinheiro-Eco Parque",
+   "name": "Venda do Pinheiro, Eco Parque",
    "lat": 38.926944,
    "lon": -9.236667
   },
