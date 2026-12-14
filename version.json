@@ -1,8 +1,8 @@
 {
- "versionCode": 28,
- "versionName": "2.19",
+ "versionCode": 29,
+ "versionName": "2.20",
  "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk",
- "notes": "Linhas regionais desenhadas pela estrada (já não em linha reta) e com cores diferentes das TUT.",
+ "notes": "Chave de assinatura nova (mais segura). Pesquisa de paragens melhorada nas linhas regionais.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
