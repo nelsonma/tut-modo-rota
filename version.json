@@ -1,8 +1,8 @@
 {
- "versionCode": 31,
- "versionName": "2.22",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=31",
- "notes": "Toque na barra da missão no mapa para ver todos os passos: tempo a pé, autocarros, mudanças, espera e hora de chegada.",
+ "versionCode": 32,
+ "versionName": "2.23",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=32",
+ "notes": "Toque em qualquer quadrado do mapa (viagem marcada, ida e volta, missão) para ver todos os passos: a pé, autocarros, mudanças, espera e chegada.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
