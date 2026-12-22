@@ -1,8 +1,8 @@
 {
- "versionCode": 32,
- "versionName": "2.23",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=32",
- "notes": "Toque em qualquer quadrado do mapa (viagem marcada, ida e volta, missão) para ver todos os passos: a pé, autocarros, mudanças, espera e chegada.",
+ "versionCode": 33,
+ "versionName": "2.24",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=33",
+ "notes": "Percursos melhores: a app procura em todas as paragens a que se chega a pé e, quando compensa, propõe sair antes e fazer o resto a pé em vez de esperar por outro autocarro. O cartão da viagem diz onde se sai e quanto se anda no fim.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
