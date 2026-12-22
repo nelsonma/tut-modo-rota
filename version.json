@@ -1,8 +1,8 @@
 {
- "versionCode": 33,
- "versionName": "2.24",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=33",
- "notes": "Percursos melhores: a app procura em todas as paragens a que se chega a pé e, quando compensa, propõe sair antes e fazer o resto a pé em vez de esperar por outro autocarro. O cartão da viagem diz onde se sai e quanto se anda no fim.",
+ "versionCode": 34,
+ "versionName": "2.25",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=34",
+ "notes": "Novidades: durante a missão, o telemóvel vibra e avisa antes da paragem onde tem de sair; aviso do último autocarro para casa; e, no fim da viagem, um botão para avisar a família de que chegou. Os desafios da semana passam a pedir só linhas da cidade.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
