@@ -1,8 +1,8 @@
 {
- "versionCode": 34,
- "versionName": "2.25",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=34",
- "notes": "Novidades: durante a missão, o telemóvel vibra e avisa antes da paragem onde tem de sair; aviso do último autocarro para casa; e, no fim da viagem, um botão para avisar a família de que chegou. Os desafios da semana passam a pedir só linhas da cidade.",
+ "versionCode": 35,
+ "versionName": "2.26",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=35",
+ "notes": "Novidades: temas personalizados. Em Mais, Temas, pode escolher ou criar as cores da app e partilhar o seu tema com um código; as cores são corrigidas sozinhas para se lerem sempre bem. O tema de origem fica igual.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
