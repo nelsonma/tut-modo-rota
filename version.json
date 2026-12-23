@@ -1,8 +1,8 @@
 {
- "versionCode": 35,
- "versionName": "2.26",
- "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=35",
- "notes": "Novidades: temas personalizados. Em Mais, Temas, pode escolher ou criar as cores da app e partilhar o seu tema com um código; as cores são corrigidas sozinhas para se lerem sempre bem. O tema de origem fica igual.",
+ "versionCode": 36,
+ "versionName": "2.27",
+ "apkUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/TUT-Modo-Rota.apk?v=36",
+ "notes": "Novidades: partilhar temas sem escrever códigos. Em Mais, Temas, toque em Partilhar: quem está ao seu lado aponta a câmara ao QR, e aos outros envia um link. Quem o recebe toca no link e a app mostra o tema, pronto a usar.",
  "dataVersion": "2026-12-04 (horários: PDFs Barraqueiro Oeste; paragens e percursos: OpenStreetMap)",
  "dataUrl": "https://raw.githubusercontent.com/nelsonma/tut-modo-rota/main/tut_data.json",
  "data2Version": "2026-12-14b (TUT: PDFs + OpenStreetMap; regionais: PDFs Barraqueiro Oeste, paragens da lista oficial, traçados pela estrada)",
